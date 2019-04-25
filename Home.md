@@ -26,9 +26,11 @@ This page contains useful information to do with what languages the project is u
 
 ## Images
 
-![Calibration Page Image](resources/Images/cal.PNG)
-![results Page Image ](resources/Images/results.png)
-![About Page Image ](resources/Images/about.png)
+![Calibration Page Image](https://github.com/BurkeBlaine1999/Mobile_App_project_2019/blob/master/resources/Images/cal.PNG)
+
+![results Page ](https://github.com/BurkeBlaine1999/Mobile_App_project_2019/blob/master/resources/Images/results.PNG)
+
+![About Page Image ](https://github.com/BurkeBlaine1999/Mobile_App_project_2019/blob/master/resources/Images/about.PNG)
 
 ## Built Using 
 **[Microsoft Visual Studio Code](https://code.visualstudio.com/)**
