@@ -26,6 +26,9 @@ This page contains useful information to do with what languages the project is u
 
 ## Images
 
+![](resources/Images/cal.PNG)
+![](resources/Images/results.PNG)
+![](resources/Images/about.PNG)
 
 ## Built Using 
 **[Microsoft Visual Studio Code](https://code.visualstudio.com/)**
