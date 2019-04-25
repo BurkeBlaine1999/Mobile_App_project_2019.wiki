@@ -24,6 +24,9 @@ This will display your results along with useful information on what to do in th
 ### App information
 This page contains useful information to do with what languages the project is using and just general information such as app version and author.
 
+## Images
+
+
 ## Built Using 
 **[Microsoft Visual Studio Code](https://code.visualstudio.com/)**
 
