@@ -35,5 +35,5 @@ This page contains useful information to do with what languages the project is u
 
 ## Author
 
-**[Blaine Burke]()
+**[Blaine Burke](https://github.com/BurkeBlaine1999)**
 
