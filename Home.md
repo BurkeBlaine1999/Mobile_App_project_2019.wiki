@@ -4,6 +4,12 @@ I have been working part time as a lifeguard since first year of college so from
 It also comes in helpful as it saves your results so that you will not lose them.
 
 ## Instructions
+
+### To Begin..
+Open the file directory of thr project and enter 'cmd' into the directory bar. 
+Once in cmd enter 'Ionic serve --lab'.
+This will launch the app in a web browser.
+
 When you first load the app you will be brought to a simple welcome page , click the enter button to proceed.
 
 You will then be taken to a tabbed page with 3 pages , Calibration , Results and App information.
@@ -17,3 +23,17 @@ This will display your results along with useful information on what to do in th
 
 ### App information
 This page contains useful information to do with what languages the project is using and just general information such as app version and author.
+
+## Built Using 
+**[Microsoft Visual Studio Code](https://code.visualstudio.com/)**
+
+## Languages Used
+* TypeScript
+* JavaScript
+* Angular
+* Ionic 3
+
+## Author
+
+**[Blaine Burke]()
+
