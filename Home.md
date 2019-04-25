@@ -1,14 +1,19 @@
 # Welcome to my Mobile Applications Project Wiki
+## Why I chose this Project
+I have been working part time as a lifeguard since first year of college so from experience I believe this app is useful as it would help new lifeguards understand pool tests and what to do in the case of the Ph or chlorine being too low.
+It also comes in helpful as it saves your results so that you will not lose them.
 
+## Instructions
+When you first load the app you will be brought to a simple welcome page , click the enter button to proceed.
 
-Instructions
-When you first load the app you will be giving three options , play the game , view the recent charts or view the top streamed artists.
+You will then be taken to a tabbed page with 3 pages , Calibration , Results and App information.
+### Calibration
+On Calibration you enter the date , time , Chlorine Levels and Ph levels.
+Once completed press enter and the app has sent the data to local storage.
 
-Game
-This game has three levels, easy , medium and hard. The main idea of the game is to guess the artist with having as little wrong guesses as you can. You will be giving three songs by an artist and four artists to choose from. If you get the answer wrong your phone will vibrate indicating you chose the wrong answer, if you guess correctly your score will go up by five points. The app will also count how many times you guessed incorrect. If you start on page , eg the easy level you have to guess every answer correct to advance to next page. You can view your score in the game menu and it will show your score and how many times you guessed incorrectly.
+### Results
+Once finished at the Calibration page , head here and click refresh Twice.(** Do This Every Time! **)
+This will display your results along with useful information on what to do in the case of for example the chlorine being too high.
 
-The top charts page
-On this page you can view who is the most popular on the charts, this will show you the top singles streamed.
-
-The top artist page
-On this page you can view the most streamed artists.
+### App information
+This page contains useful information to do with what languages the project is using and just general information such as app version and author.
